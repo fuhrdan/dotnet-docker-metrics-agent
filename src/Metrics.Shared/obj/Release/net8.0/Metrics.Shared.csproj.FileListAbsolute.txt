@@ -1,0 +1,11 @@
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\bin\Release\net8.0\Metrics.Shared.deps.json
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\bin\Release\net8.0\Metrics.Shared.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\bin\Release\net8.0\Metrics.Shared.pdb
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\Metrics.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\Metrics.Shared.AssemblyInfoInputs.cache
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\Metrics.Shared.AssemblyInfo.cs
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\Metrics.Shared.csproj.CoreCompileInputs.cache
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\Metrics.Shared.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\refint\Metrics.Shared.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\Metrics.Shared.pdb
+C:\.CSharpProjects\dotnet-docker-metrics-agent\src\Metrics.Shared\obj\Release\net8.0\ref\Metrics.Shared.dll

@@ -1,0 +1,16 @@
+services:
+  api:
+    build:
+      context: ../
+      dockerfile: docker/api.Dockerfile
+    ports:
+      - "5000:8080"
+
+  agent:
+    build:
+      context: ../
+      dockerfile: docker/agent.Dockerfile
+    environment:
+      METRICS_API_URL: http://api:8080/metrics
+    depends_on:
+      - api

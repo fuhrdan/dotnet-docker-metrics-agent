@@ -1,0 +1,14 @@
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Api.exe
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\appsettings.Development.json
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\appsettings.json
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Api.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Api.deps.json
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Api.runtimeconfig.json
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Api.pdb
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Microsoft.AspNetCore.OpenApi.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Microsoft.OpenApi.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Swashbuckle.AspNetCore.Swagger.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Shared.dll
+C:\.CSharpProjects\dotnet-docker-metrics-agent\publish\Metrics.Shared.pdb

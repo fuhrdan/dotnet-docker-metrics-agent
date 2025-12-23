@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Metrics.Api.props" />
+</Project>
